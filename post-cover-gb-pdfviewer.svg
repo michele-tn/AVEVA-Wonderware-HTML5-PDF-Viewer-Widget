@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">AVEVA Wonderware HTML5 PDF Viewer Widget</title>
+  <desc id="desc">Presentation cover for the GB PDF Viewer CWP widget for AVEVA Wonderware and System Platform, based on Mozilla PDF.js.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2533"/>
+      <stop offset="0.5" stop-color="#2f3f48"/>
+      <stop offset="1" stop-color="#f5f7f1"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="1" stop-color="#eef3f1" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="pdfHeader" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#840000"/>
+      <stop offset="1" stop-color="#c21f1f"/>
+    </linearGradient>
+    <linearGradient id="jsHeader" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#126a63"/>
+      <stop offset="1" stop-color="#2d9c8f"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#08131c" flood-opacity="0.25"/>
+    </filter>
+    <style>
+      .label { font-family: "Segoe UI", Arial, Helvetica, sans-serif; fill: #ffffff; }
+      .ink { font-family: "Segoe UI", Arial, Helvetica, sans-serif; fill: #18303f; }
+      .muted { fill: #5e7280; }
+      .small { font-size: 24px; font-weight: 600; }
+      .tiny { font-size: 19px; font-weight: 600; }
+      .uiText { font-size: 18px; fill: #263a45; font-family: "Segoe UI", Arial, Helvetica, sans-serif; }
+      .uiHead { font-size: 18px; fill: #ffffff; font-weight: 700; font-family: "Segoe UI", Arial, Helvetica, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#background)"/>
+  <path d="M0 726 C226 650 360 752 578 690 C798 627 884 520 1098 548 C1324 578 1404 704 1600 638 L1600 900 L0 900 Z" fill="#dfe9e3" opacity="0.55"/>
+  <path d="M0 794 C278 719 436 818 696 758 C942 702 1070 665 1268 712 C1410 746 1500 748 1600 716 L1600 900 L0 900 Z" fill="#ffffff" opacity="0.6"/>
+
+  <g transform="translate(94 86)">
+    <text class="label" x="0" y="0" font-size="32" font-weight="700" letter-spacing="0">HTML5 / CWP Widget</text>
+    <text class="label" x="0" y="88" font-size="76" font-weight="800" letter-spacing="0">AVEVA Wonderware</text>
+    <text class="label" x="0" y="164" font-size="76" font-weight="800" letter-spacing="0">PDF Viewer</text>
+    <text class="label" x="0" y="212" font-size="28" font-weight="500" opacity="0.86">Mozilla PDF.js powered document viewing</text>
+    <text class="label" x="0" y="248" font-size="28" font-weight="500" opacity="0.86">for industrial HMI screens</text>
+  </g>
+
+  <g transform="translate(94 390)">
+    <rect x="0" y="0" width="400" height="112" rx="8" fill="#ffffff" opacity="0.95" filter="url(#shadow)"/>
+    <rect x="20" y="22" width="60" height="60" rx="8" fill="#f3e7e7"/>
+    <path d="M32 18 H58 L72 32 V78 H32 Z" transform="scale(.86) translate(12 5)" fill="#ffffff" stroke="#840000" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M58 18 V32 H72" transform="scale(.86) translate(12 5)" fill="none" stroke="#840000" stroke-width="5" stroke-linejoin="round"/>
+    <text class="ink" x="100" y="43" font-size="27" font-weight="800">System Platform</text>
+    <text class="ink muted" x="100" y="72" font-size="18" font-weight="600">Publishes PdfHttpUrl</text>
+    <text class="ink muted" x="100" y="96" font-size="18" font-weight="600">Widget renders the document</text>
+  </g>
+
+  <g transform="translate(526 446)">
+    <path d="M0 0 L148 0" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.88"/>
+    <path d="M164 0 L141 -13 L141 13 Z" fill="#ffffff" opacity="0.88"/>
+    <text class="label" x="16" y="-22" font-size="20" font-weight="700">PDF URL</text>
+  </g>
+
+  <g transform="translate(700 306)" filter="url(#shadow)">
+    <rect x="0" y="0" width="812" height="390" rx="8" fill="url(#panel)"/>
+    <rect x="0" y="0" width="812" height="56" rx="8" fill="url(#pdfHeader)"/>
+    <path d="M0 48 L812 48 L812 56 L0 56 Z" fill="#840000"/>
+    <text class="uiHead" x="24" y="36">GB_PDFViewer</text>
+    <text class="uiHead" x="650" y="36" opacity="0.85">CWP Widget</text>
+
+    <g transform="translate(20 76)">
+      <rect x="0" y="0" width="772" height="40" rx="3" fill="#8b0000"/>
+      <rect x="16" y="8" width="48" height="24" rx="3" fill="#ffffff"/>
+      <text class="ink" x="25" y="27" font-size="15" font-weight="800">PDF</text>
+      <text class="label" x="82" y="27" font-size="20" font-weight="800">Visualizzazione documento PDF</text>
+      <rect x="492" y="8" width="58" height="24" rx="2" fill="#222222" stroke="#555555"/>
+      <text class="label" x="506" y="26" font-size="15" font-weight="700">1 / 8</text>
+      <rect x="560" y="8" width="34" height="24" rx="2" fill="#b00000" stroke="#ffffff"/>
+      <text class="label" x="572" y="26" font-size="20" font-weight="800">-</text>
+      <rect x="604" y="8" width="60" height="24" rx="2" fill="#222222" stroke="#555555"/>
+      <text class="label" x="616" y="26" font-size="15" font-weight="700">100%</text>
+      <rect x="674" y="8" width="34" height="24" rx="2" fill="#b00000" stroke="#ffffff"/>
+      <text class="label" x="685" y="26" font-size="20" font-weight="800">+</text>
+      <rect x="718" y="8" width="36" height="24" rx="2" fill="#b00000" stroke="#ffffff"/>
+      <text class="label" x="728" y="26" font-size="13" font-weight="800">...</text>
+    </g>
+
+    <g transform="translate(54 142)">
+      <rect x="0" y="0" width="274" height="204" rx="4" fill="#ffffff" stroke="#d2dce0"/>
+      <rect x="0" y="0" width="274" height="26" rx="4" fill="#f1f4f3"/>
+      <circle cx="18" cy="13" r="5" fill="#c21f1f"/>
+      <circle cx="34" cy="13" r="5" fill="#d8b316"/>
+      <circle cx="50" cy="13" r="5" fill="#126a63"/>
+      <text class="uiText" x="74" y="19" font-size="13" font-weight="700">Native viewer</text>
+      <rect x="38" y="50" width="198" height="126" fill="#fff9f6" stroke="#ead6d0"/>
+      <path d="M68 76 H206 M68 102 H206 M68 128 H182 M68 154 H146" stroke="#8a9aa3" stroke-width="5" stroke-linecap="round"/>
+      <rect x="166" y="126" width="52" height="34" fill="#f3e7e7" stroke="#840000"/>
+      <text class="ink" x="178" y="148" font-size="14" font-weight="800">PDF</text>
+    </g>
+
+    <g transform="translate(358 142)">
+      <rect x="0" y="0" width="274" height="204" rx="4" fill="#ffffff" stroke="#d2dce0"/>
+      <rect x="0" y="0" width="274" height="26" rx="4" fill="#f1f4f3"/>
+      <text class="uiText" x="18" y="19" font-size="13" font-weight="700">PDF.js official viewer</text>
+      <rect x="24" y="46" width="226" height="28" rx="2" fill="#eeeeee" stroke="#ccd5d8"/>
+      <rect x="40" y="54" width="20" height="12" fill="#840000"/>
+      <path d="M76 60 H150 M164 60 H202" stroke="#596c75" stroke-width="5" stroke-linecap="round"/>
+      <rect x="36" y="92" width="202" height="82" fill="#ffffff" stroke="#dce3e5"/>
+      <path d="M58 118 H218 M58 142 H186" stroke="#8a9aa3" stroke-width="5" stroke-linecap="round"/>
+    </g>
+
+    <g transform="translate(662 142)">
+      <rect x="0" y="0" width="96" height="204" rx="4" fill="#2b2b2b"/>
+      <rect x="16" y="22" width="64" height="84" fill="#ffffff"/>
+      <path d="M26 42 H70 M26 60 H70 M26 78 H58" stroke="#87969d" stroke-width="4" stroke-linecap="round"/>
+      <rect x="16" y="122" width="64" height="52" fill="#ffffff"/>
+      <path d="M26 142 H70 M26 158 H56" stroke="#87969d" stroke-width="4" stroke-linecap="round"/>
+      <text class="label" x="19" y="194" font-size="13" font-weight="700">High quality</text>
+    </g>
+  </g>
+
+  <g transform="translate(720 724)">
+    <rect x="0" y="0" width="792" height="90" rx="8" fill="#ffffff" opacity="0.95" filter="url(#shadow)"/>
+    <g transform="translate(28 22)">
+      <rect x="0" y="0" width="46" height="46" rx="8" fill="#e7f0ed"/>
+      <path d="M13 24 L22 33 L35 15" fill="none" stroke="#126a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text class="ink" x="92" y="36" font-size="22" font-weight="800">Native, PDF.js Official, and High Quality Canvas modes</text>
+    <text class="ink muted" x="92" y="64" font-size="17" font-weight="600">TextLayer, CMaps, WASM assets, debug log, and embedded fallback PDF</text>
+  </g>
+
+  <g transform="translate(105 674)">
+    <text class="label" x="0" y="0" font-size="28" font-weight="800">Runtime properties</text>
+    <g transform="translate(0 28)">
+      <rect x="0" y="0" width="148" height="42" rx="8" fill="#ffffff" opacity="0.94"/>
+      <text class="ink tiny" x="74" y="28" text-anchor="middle">PdfHttpUrl</text>
+      <rect x="164" y="0" width="158" height="42" rx="8" fill="#ffffff" opacity="0.94"/>
+      <text class="ink tiny" x="243" y="28" text-anchor="middle">ViewerMode</text>
+      <rect x="338" y="0" width="136" height="42" rx="8" fill="#ffffff" opacity="0.94"/>
+      <text class="ink tiny" x="406" y="28" text-anchor="middle">TextLayer</text>
+      <rect x="486" y="0" width="104" height="42" rx="8" fill="#ffffff" opacity="0.94"/>
+      <text class="ink tiny" x="538" y="28" text-anchor="middle">Debug</text>
+    </g>
+  </g>
+
+  <g transform="translate(82 824)">
+    <rect x="0" y="0" width="1000" height="56" rx="8" fill="#142c3a" opacity="0.9"/>
+    <text class="label" x="24" y="36" font-size="21" font-weight="700" opacity="1">Mozilla PDF.js packaged as an AVEVA Wonderware HTML5/CWP document viewer</text>
+  </g>
+</svg>
